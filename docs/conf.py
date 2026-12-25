@@ -52,6 +52,9 @@ rst_prolog = """
 
     <br><br><br>
 
+.. warning::
+    **Qiskit Nature PySCF is no longer maintained.**
+
 .. |version| replace:: {0}
 """.format(
     release
@@ -63,6 +66,9 @@ nbsphinx_prolog = """
 
     .. role:: raw-html(raw)
         :format: html
+
+    .. warning::
+        **Qiskit Nature PySCF is no longer maintained.**
 
     .. note::
         This page was generated from `docs/{{ docname }}`__.
